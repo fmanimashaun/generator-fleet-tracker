@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+
+# Supabase CLI: local config and cache (candidates generate their own)
+supabase/.temp/
+supabase/config.toml
+supabase/config.jsonc
+supabase/.branches/
