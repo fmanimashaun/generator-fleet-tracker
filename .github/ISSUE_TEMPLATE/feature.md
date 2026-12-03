@@ -20,4 +20,6 @@ labels: feature
 
 ## Plan
 
-<!-- Written by the agents before any work starts: the steps, the files they expect to change, and the tests they will add. -->
+<!-- Link to the plan for the work slice this issue belongs to, written by the agents and committed before any work starts. See docs/plans/README.md for the format. -->
+
+- docs/plans/<slice-name>/plan.md

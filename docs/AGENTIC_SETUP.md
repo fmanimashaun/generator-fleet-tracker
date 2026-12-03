@@ -1,6 +1,13 @@
 # Agentic setup
 
-<!-- Keep the headings. Delete the guidance comments when you fill it in. -->
+<!--
+How to use this file
+- What it is: how this repository's AI workflow is set up, so a colleague using any AI tool can run it.
+- When: once the workflow runs, and again whenever you change it.
+- Links: name every instruction file, rule, prompt, skill, sub-agent and GitHub workflow, with its path,
+  and say how they use the templates listed in docs/README.md.
+- Keep the headings. Delete the guidance comments when you fill it in.
+-->
 
 ## 1. How the workflow runs
 

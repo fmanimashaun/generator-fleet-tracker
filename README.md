@@ -42,6 +42,14 @@ The rules are in the `public.generator_status` view in [`supabase/migrations`](s
 
 These rules are enforced by row-level security in the database, and are covered by tests.
 
+<!--
+How to use this file
+- The sections above "Tech stack" describe the base app; update them when your feature changes what the app does or who can do what.
+- Fill in every section from "Tech stack" down, and check that every step works.
+- Links: "Documents" points to every document in docs/; keep it complete (see docs/README.md for how they fit together).
+- Never put keys, passwords or real logins here. Delete the guidance comments when you fill it in.
+-->
+
 ## Tech stack
 
 <!-- Add the version of each. -->
@@ -72,7 +80,7 @@ These rules are enforced by row-level security in the database, and are covered 
 
 ## Deploying
 
-<!-- How to deploy, and where the app is hosted. Link to docs/HOSTING.md. -->
+<!-- How to deploy to Vercel and Supabase. -->
 
 ## Branching and releases
 
@@ -88,7 +96,8 @@ These rules are enforced by row-level security in the database, and are covered 
 - [PRD](docs/PRD.md)
 - [Release notes](docs/RELEASE_NOTES.md)
 - [Agentic setup](docs/AGENTIC_SETUP.md)
-- [Hosting](docs/HOSTING.md)
+- [Plans](docs/plans/README.md)
+- [How the documents fit together](docs/README.md)
 - [Changelog](CHANGELOG.md)
 
 ## Data

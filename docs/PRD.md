@@ -1,9 +1,13 @@
 # PRD: <feature name>
 
 <!--
-Mini PRD. 500 words maximum, not counting these guidance comments.
-Keep every heading and its number.
-Delete the guidance comments when you fill it in.
+How to use this file
+- What it is: the mini PRD for this release. It turns the problem into a decision about what release 1 does.
+- When: before any issue, plan or code.
+- Links: every rule is numbered R-1, R-2, … and every acceptance criterion AC-1, AC-2, …
+  Those numbers are reused in the issues, the plans, the test names and the demo (see docs/README.md).
+- Limits: 500 words maximum, not counting these guidance comments. Keep every heading and its number.
+- Delete the guidance comments when you fill it in.
 -->
 
 ## 1. Findings
@@ -18,7 +22,7 @@ Delete the guidance comments when you fill it in.
 
 ### In scope
 
-- <what release 1 includes>
+- <what release 1 includes, and why it comes first>
 
 ### Left out
 
@@ -48,13 +52,13 @@ Your demo shows them in this order. -->
 
 ## 8. Problems to solve
 
-<!-- One row for each of the six problems you were given. -->
+<!-- One row for each of the six problems you were given. Every row needs a reason, whether it is solved or left out. -->
 
-| # | Problem | Solved in release 1, or left out? | Where (R-/AC- numbers, or the reason it is left out) |
-| --- | --- | --- | --- |
-| 1 | Site leads cannot ask for a service in the app | | |
-| 2 | Requests for generators that do not need a service | | |
-| 3 | The same generator requested more than once | | |
-| 4 | No single place to see, decide and record who and when | | |
-| 5 | Nobody closes the loop after a service | | |
-| 6 | Dashboard does not show which generators have a request in progress | | |
+| # | Problem | Solved in release 1, or left out? | Where (R-/AC- numbers) | Why |
+| --- | --- | --- | --- | --- |
+| 1 | Site leads cannot ask for a service in the app | | | |
+| 2 | Requests for generators that do not need a service | | | |
+| 3 | The same generator requested more than once | | | |
+| 4 | No single place to see, decide and record who and when | | | |
+| 5 | Nobody closes the loop after a service | | | |
+| 6 | Dashboard does not show which generators have a request in progress | | | |

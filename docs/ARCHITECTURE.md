@@ -1,5 +1,13 @@
 # Architecture
 
+<!--
+How to use this file
+- What it is: how the app is built today. It describes the base app; it is not a template to replace.
+- When: in the same pull request as the change.
+- Links: the README's "Documents" section and docs/README.md point here.
+- Delete this comment once you have updated the file for your feature.
+-->
+
 ## Shape
 
 ```
